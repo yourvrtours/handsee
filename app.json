@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "handsee",
+    "name": "HandSee",
     "slug": "handsee",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -33,7 +33,7 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#F5F5F7",
           "dark": {
             "backgroundColor": "#000000"
           }
